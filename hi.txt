@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 hiiiiii
+=======
+vidhyavardhaka eng
+>>>>>>> vvce
